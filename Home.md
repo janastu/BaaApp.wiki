@@ -2,7 +2,7 @@ The application allows to track, record waypoints interactively on the map with 
 
 ## Install
 
-Download the app from http://mitan.in/followsheep/followsheep.apk onto the phone. Click to install. The app will be installed.
+Download the app from https://github.com/janastu/BaaApp/releases/download/v0/baaapp.apk onto the phone. Click to install. The app will be installed.
  
 
 ## Configure
